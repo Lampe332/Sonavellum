@@ -1,27 +1,32 @@
 # Sonavellum privacy
 
-Sonavellum changes how the Audible Cloud Player looks and lets you adjust the volume. It runs in your browser.
+Version 1.7.0 · December 12, 2026
 
-## What the player reads
+Sonavellum personalizes the Audible Cloud Player. Processing takes place in your browser.
 
-On supported Audible player pages, Sonavellum reads the title, author, cover image and current chapter that Audible already displays. It uses the page’s audio element for volume and mute. The full-screen background uses the same cover image, so your browser may request it again from Audible’s image host.
+## What the extension uses
+
+On supported Audible web player pages, Sonavellum reads the book title, author, cover, chapter and playback controls that Audible displays. It uses the page's audio element to adjust volume, mute and pause playback. The player can display a blurred copy of the cover, which may cause the browser to request the image again from Audible's image provider.
+
+The extension responds to pointer, focus and keyboard events to reveal controls in full screen. It does not record those events, store a list of titles, read account credentials or request browser history.
 
 ## What stays on your device
 
-The extension saves your theme, background choices and control timeout in your browser profile. Each Audible site keeps your volume and mute setting in its local storage. The choice between Audible view and Sonavellum stays in the tab’s session storage. When you upgrade from Hörraum, the extension can import your previous theme.
+- Your language, theme, motion, backdrop and auto-hide settings stay in local extension storage in this browser profile until changed or uninstalled. Sonavellum can import an older Hörraum theme from the Audible site's local storage.
+- Volume and mute are saved in the local storage of each Audible site. Scripts on that site can access those settings. They can remain after uninstalling the extension.
+- Your choice of Audible view is stored in the site's session storage for the tab.
+- The sleep timer keeps a deadline in memory for the current player. It expires, or is cleared when canceled, when you switch to Audible view, reload or close the page.
 
-## Who receives data
+## Sharing and limited use
 
-Sonavellum has no developer server, advertising, analytics or remote scripts. The developer does not receive or sell your listening history or preferences. Audible and its providers handle playback, sign-in and their own site traffic.
+Sonavellum has no developer server, advertising, analytics or remotely hosted extension code. The developer does not receive your book details, preferences or listening history. Audible and its service providers handle images, playback, authentication and their own site traffic.
 
-## Removing saved settings
+Sonavellum uses player information solely to display and control the audiobook in your browser. Its use of information complies with the Chrome Web Store User Data Policy, including the Limited Use requirements. The developer does not sell this information, use it for advertising or credit decisions, or transfer it to data brokers.
 
-Uninstalling Sonavellum removes its extension storage. To remove the volume and legacy theme stored on an Audible site, clear that site’s data in your browser. This can also sign you out of Audible.
+## Your choices
 
-## Limited use
-
-Sonavellum uses player content only to display and control the audiobook in your browser. Pointer, keyboard and focus events reveal the full-screen controls. The extension does not record these events or keep a list of titles. Its use of this information complies with the Chrome Web Store User Data Policy, including the Limited Use requirements. The developer does not use it for advertising, sell it, transfer it to data brokers or use it for credit decisions.
+Change preferences in Settings. Uninstalling removes extension storage. To remove volume, mute and legacy theme settings, clear site data for the relevant Audible site. This may sign you out. Close the player tab to end its session.
 
 ## Contact
 
-For questions about this extension, use [Sonavellum support](https://github.com/Lampe332/Sonavellum/issues). Issues are public. Please omit account details and private listening information.
+Use [Sonavellum support](https://github.com/Lampe332/Sonavellum/issues). Issues are public. Please omit account details and private listening information.
