@@ -76,3 +76,7 @@ The only browser permission it asks for is `storage`, and it runs only on Audibl
 [Audible Audio Control](https://chromewebstore.google.com/detail/audible-audio-control/djbhnpbemmoeenglcdojbkmpdmlcgeoi) gave me the idea for the volume slider. Titles are set in Instrument Serif, which ships with its [OFL license](https://openfontlicense.org/). The screenshots show a made-up book in a local test player.
 
 Sonavellum is an independent project, not affiliated with Audible or Amazon.
+
+## License
+
+Sonavellum is free software under the [GPL-3.0](LICENSE). The bundled font Instrument Serif keeps its own OFL license.
