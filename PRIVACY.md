@@ -1,21 +1,21 @@
 # Sonavellum privacy
 
-Version 1.7.0 · December 12, 2026
+Version 1.13.0 · December 24, 2026
 
 Sonavellum personalizes the Audible Cloud Player. Processing takes place in your browser.
 
 ## What the extension uses
 
-On supported Audible web player pages, Sonavellum reads the book title, author, cover, chapter and playback controls that Audible displays. It uses the page's audio element to adjust volume, mute and pause playback. The player can display a blurred copy of the cover, which may cause the browser to request the image again from Audible's image provider.
+On supported Audible web player pages, Sonavellum reads the book title, author, cover, current chapter, time left, position in the chapter and playback controls that Audible displays. It uses the page's audio element to adjust volume, mute and pause playback. When the sleep timer ends, it lowers the volume, then presses Audible's own buttons for pause and 30 seconds back. If a button does not respond, it pauses or rewinds the audio directly. The player can display a blurred copy of the cover, which may cause the browser to request the image again from Audible's image provider.
 
-The extension responds to pointer, focus and keyboard events to reveal controls in full screen. It does not record those events, store a list of titles, read account credentials or request browser history.
+The extension responds to pointer, focus, mouse wheel and keyboard events to reveal controls in full screen, change the volume and run its keyboard shortcuts. In full screen, it asks the browser to keep the display on while the book plays. It does not record any of this, store a list of titles, read account credentials or request browser history.
 
 ## What stays on your device
 
-- Your language, theme, motion, backdrop and auto-hide settings stay in local extension storage in this browser profile until changed or uninstalled. Sonavellum can import an older Hörraum theme from the Audible site's local storage.
+- Your language, Audible site, theme, motion, backdrop and auto-hide settings stay in local extension storage in this browser profile until changed or uninstalled. The language follows your browser unless you choose one. The library link opens the selected Audible site only when you click it. Sonavellum can import an older Hörraum theme from the Audible site's local storage.
 - Volume and mute are saved in the local storage of each Audible site. Scripts on that site can access those settings. They can remain after uninstalling the extension.
 - Your choice of Audible view is stored in the site's session storage for the tab.
-- The sleep timer keeps a deadline in memory for the current player. It expires, or is cleared when canceled, when you switch to Audible view, reload or close the page.
+- A running sleep timer is stored in the site's session storage for the tab, so it survives a reload. It is removed when it ends, when you cancel it, when you switch to Audible view or when you close the tab.
 
 ## Sharing and limited use
 
